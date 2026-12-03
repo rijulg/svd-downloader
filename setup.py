@@ -17,9 +17,9 @@ setuptools.setup(
     long_description=long_description,
     long_description_content_type="text/markdown",
     install_requires=[
-        "dask>=2024.1.1",
-        "beautifulsoup4>=4.12.3",
+        "nspfile>=0.1.4",
         "requests>=2.31.0",
+        "soundfile>=0.12.1",
     ],
     classifiers=[
         "Development Status :: 4 - Beta",
